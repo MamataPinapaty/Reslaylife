@@ -1,0 +1,6 @@
+{
+  "name": "ReSlay Life",
+  "description": "Rediscover. Reinvent. Rise. A global women's empowerment platform, digital magazine, career comeback hub, learning academy, and wellness community.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
